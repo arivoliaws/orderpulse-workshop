@@ -15,10 +15,10 @@ cd orderpulse
 # Make it a git repo with a clean starting point (the labs branch from main)
 git init -q -b main
 
-# The following line may be optional.  First, try without this.  If there is an error, then add this.  Anyways, the "git add" line needs to be re-run  
+# The following line may be optional.  First, try without this.  If there is an error, then add this.  Either way, the "git add" line needs to be re-run  
 git config user.name  "Participant"
 
-# The following line may be optional.  First, try without this.  If there is an error, then add this.  Anyways, the "git add" line needs to be re-run  
+# The following line may be optional.  First, try without this.  If there is an error, then add this.  Either way, the "git add" line needs to be re-run  
 git config user.email "participant@example.com"
 
 git add -A && git commit -qm "Baseline"
