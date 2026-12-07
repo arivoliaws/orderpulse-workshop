@@ -14,8 +14,13 @@ cd orderpulse
 
 # Make it a git repo with a clean starting point (the labs branch from main)
 git init -q -b main
+
+# The following line may be optional.  First, try without this.  If there is an error, then add this.  
 git config user.name  "Participant"
+
+# The following line may be optional.  First, try without this.  If there is an error, then add this.  
 git config user.email "participant@example.com"
+
 git add -A && git commit -qm "Baseline"
 
 # Python 3.11+ environment
